@@ -1,0 +1,30 @@
+html-hyper text markup language
+
+html---> head,body
+head---> title,meta,link, style,script
+body---> h1  to h6  p ul ol  li  
+
+table   th-->bold td -> table data  tr--->table row
+
+semantic tags non-semantic tags
+meaning tags header, footer, main aside, section article nav
+ex: div span  
+
+block vs inline  
+block---> new line  width:100%
+inline---> content space   
+ex: block--> header , footer, h1 p li  audio video marquee div form
+ex: inline --> a img input button span
+
+<strong>  ---> <b>
+<em>  ----> <i>
+<u>   
+
+//form
+<fieldset>
+input type=text,checkbox,radio,email,password,date,number,range,color,search,url
+textara--->  multiple lines---> row 
+select
+option
+
+
