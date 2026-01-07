@@ -1,0 +1,12 @@
+//css-->cascading style sheet
+//it is useful designing html Elements
+/*
+
+inline style sheet  attribute  <h1 style="color:blue">  (Priority)
+
+internal style sheet  <style></style>  head
+external style sheet  link:css  
+iice
+inline id class element   (css specificity)
+
+/*
